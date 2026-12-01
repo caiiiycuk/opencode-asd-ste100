@@ -6,13 +6,6 @@
   "exports": {
     ".": "./index.mjs"
   },
-  "files": [
-    "index.mjs",
-    "rules.md",
-    "SKILL.md",
-    "references",
-    "examples"
-  ],
   "scripts": {
     "test": "node test.mjs"
   },

@@ -9,25 +9,15 @@ The plugin does two things:
 
 ## Install
 
-From npm:
-
-```sh
-opencode plugin add opencode-asd-ste100@latest
-```
-
-From GitHub:
-
 ```sh
 opencode plugin add github:caiiiycuk/opencode-asd-ste100#main
 ```
 
+OpenCode follows the `main` branch and installs updates on startup and every 24 hours.
+
 ## Disable
 
 Add `"-asd-ste100"` to `plugins` in `opencode.json(c)`.
-
-## Release
-
-Push a tag `vX.Y.Z` that matches `version` in `package.json`. The `Publish` workflow publishes to npm through [trusted publishing](https://docs.npmjs.com/trusted-publishers). No npm token is stored in the repository.
 
 ## License
 
