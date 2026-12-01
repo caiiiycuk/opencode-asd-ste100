@@ -1,0 +1,33 @@
+{
+  "name": "opencode-asd-ste100",
+  "version": "0.1.0",
+  "description": "OpenCode plugin: always-on ASD-STE100 (Simplified Technical English) writing rules",
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "rules.md",
+    "SKILL.md",
+    "references",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "asd-ste100",
+    "simplified-technical-english"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caiiiycuk/opencode-asd-ste100.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
